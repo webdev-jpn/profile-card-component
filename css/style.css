@@ -1,0 +1,111 @@
+html {
+  font-size: 18px;
+}
+
+body {
+  font-size: 1rem;
+  color: hsl(229deg, 23%, 23%);
+  line-height: 1.25;
+  font-weight: 400;
+  font-family: "Kumbh Sans", sans-serif;
+  position: relative;
+  background-color: hsl(185deg, 75%, 39%);
+  background-image: url(../images/bg-pattern-top.svg), url(../images/bg-pattern-bottom.svg);
+  background-repeat: no-repeat;
+  background-position: left -750px top -500px, right -700px bottom -1000px;
+}
+@media (min-width: 768px) and (max-width: 1439px) {
+  body {
+    background-position: left -750px top -500px, right -700px bottom -500px;
+  }
+}
+@media (min-width: 1440px) {
+  body {
+    background-position: left -350px top -500px, right -300px bottom -200px;
+  }
+}
+
+main {
+  padding: 0 1.33rem;
+}
+
+.card {
+  max-width: 18.1111rem;
+  width: 100%;
+  margin: 9.6111rem auto;
+  border-radius: 1rem;
+  background-color: hsl(0deg, 100%, 100%);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .card {
+    max-width: 19.4444rem;
+    margin-top: 19.2222rem;
+  }
+}
+
+.card__background {
+  height: 8rem;
+  border-radius: 1rem 1rem 0 0;
+  background-image: url(../images/bg-pattern-card.svg);
+  background-repeat: no-repeat;
+}
+
+.card__profile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2.6666rem;
+}
+.card__profile img {
+  position: absolute;
+  top: -2.6666rem;
+  border-radius: 50%;
+  width: 5.3333rem;
+  border: 5px solid hsl(0deg, 100%, 100%);
+}
+
+.card__profile-content {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.card__name {
+  font-weight: 700;
+}
+
+.card__age {
+  color: hsl(227deg, 10%, 46%);
+}
+
+.card__location {
+  margin-top: 0.5rem;
+  color: hsl(227deg, 10%, 46%);
+}
+
+.card__information {
+  display: flex;
+  gap: 3.1111rem;
+  margin-top: 1.3333rem;
+  padding: 1.3333rem 0;
+  justify-content: center;
+  border-top: 1px solid hsl(225deg, 10%, 92%);
+}
+
+.card__information-wrapper {
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+}
+
+.card__information-number {
+  font-weight: 700;
+}
+
+.card__information-label {
+  font-size: 0.5555rem;
+  color: hsl(227deg, 10%, 46%);
+  letter-spacing: 0.083rem;
+}
